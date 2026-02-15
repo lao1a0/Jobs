@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Matcher</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-logo">职</span>
+          <div>
+            <h1>智聘匹配</h1>
+            <p>AI 简历匹配平台</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span class="pill">实时匹配</span>
+          <span class="pill ghost">企业版</span>
+        </div>
+      </header>
+
+      <section class="card form-card">
+        <form id="upload-form">
+          <div class="form-grid">
+            <div class="form-row full">
+              <label for="resume">上传简历（可多选 PDF）</label>
+              <input type="file" id="resume" name="resume" accept=".pdf" multiple required />
+              <span class="hint">可选择多份简历，匹配时从下拉框选择</span>
+            </div>
+            <div class="form-row">
+              <label for="resume_select">选择简历</label>
+              <select id="resume_select" name="resume_select">
+                <option value="">请选择</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="category">岗位类别</label>
+              <select id="category" name="category">
+                <option value="tech">tech</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="top_k">返回数量</label>
+              <input type="number" id="top_k" name="top_k" value="5" min="1" max="20" />
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit">一键匹配岗位</button>
+            <span class="hint">系统自动按照匹配度排序</span>
+          </div>
+        </form>
+        <div id="status" class="status"></div>
+      </section>
+
+      <section class="results card">
+        <div class="results-header">
+          <h2>匹配结果</h2>
+          <span class="results-subtitle">按匹配度从高到低排序</span>
+        </div>
+        <div id="results-list"></div>
+      </section>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "skill_categories": {
+    "programming": {
+      "name": "编程语言",
+      "keywords": [
+        "python", "java", "javascript", "c++", "c#", "php", "ruby", "go", "rust",
+        "swift", "kotlin", "typescript", "html", "css", "sql", "nosql", "mongodb",
+        "mysql", "postgresql", "redis", "docker", "kubernetes", "aws", "azure",
+        "react", "vue", "angular", "node.js", "django", "flask", "spring", "hibernate"
+      ],
+      "weight": 0.4
+    },
+    "data_science": {
+      "name": "数据科学",
+      "keywords": [
+        "machine learning", "deep learning", "tensorflow", "pytorch", "scikit-learn",
+        "pandas", "numpy", "matplotlib", "seaborn", "plotly", "jupyter", "r语言",
+        "统计学", "数据分析", "数据挖掘", "数据可视化", "算法", "模型训练"
+      ],
+      "weight": 0.3
+    },
+    "management": {
+      "name": "管理能力",
+      "keywords": [
+        "项目管理", "团队管理", "产品管理", "敏捷开发", "scrum", "kanban",
+        "领导力", "沟通能力", "协调能力", "决策能力", "战略规划", "业务分析"
+      ],
+      "weight": 0.2
+    },
+    "design": {
+      "name": "设计能力",
+      "keywords": [
+        "ui设计", "ux设计", "平面设计", "photoshop", "illustrator", "figma",
+        "sketch", "adobe", "原型设计", "用户研究", "交互设计", "视觉设计"
+      ],
+      "weight": 0.1
+    }
+  },
+  "education_keywords": [
+    "本科", "学士", "硕士", "研究生", "博士", "mba", "emba",
+    "计算机科学", "软件工程", "信息管理", "电子工程", "数学",
+    "统计学", "物理学", "工商管理", "市场营销", "金融学"
+  ],
+  "experience_keywords": [
+    "工作经验", "工作经历", "实习经历", "项目经验", "负责", "参与",
+    "开发", "设计", "管理", "领导", "协调", "完成", "实现"
+  ],
+  "language_keywords": [
+    "英语", "日语", "韩语", "法语", "德语", "西班牙语", "俄语"
+  ],
+  "certification_keywords": [
+    "证书", "认证", "cisco", "microsoft", "oracle", "pmp", "cpa", "aws"
+  ],
+  "location_keywords": [
+    "北京", "上海", "广州", "深圳", "杭州", "成都", "武汉", "西安"
+  ]
+}

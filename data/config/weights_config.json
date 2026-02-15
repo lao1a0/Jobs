@@ -1,0 +1,29 @@
+{
+  "scoring_weights": {
+    "skills": 0.35,
+    "experience": 0.25,
+    "education": 0.20,
+    "text_similarity": 0.10,
+    "certifications": 0.05,
+    "languages": 0.05
+  },
+  "matching_weights": {
+    "skill_weight": 0.4,
+    "experience_weight": 0.3,
+    "education_weight": 0.2,
+    "text_weight": 0.1
+  },
+  "score_thresholds": {
+    "excellent": 90,
+    "good": 80,
+    "fair": 70,
+    "poor": 60,
+    "very_poor": 50
+  },
+  "experience_levels": {
+    "excellent": 1.0,
+    "good": 0.8,
+    "partial": 0.5,
+    "insufficient": 0.3
+  }
+}
